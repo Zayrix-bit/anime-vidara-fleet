@@ -49,3 +49,5 @@ jobs:
             --data-urlencode "STREAMTAPE_KEY=$STREAMTAPE_KEY" \
             --data-urlencode "CPANEL_API_URL=$CPANEL_API_URL" \
             --data-urlencode "CPANEL_API_SECRET=$CPANEL_API_SECRET"
+
+# trigger
